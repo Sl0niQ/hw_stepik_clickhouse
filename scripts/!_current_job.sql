@@ -9,6 +9,7 @@ SELECT count(*) FROM edu_dlq.ym_visits;
 
 DROP table edu_etl.mv_bronze_to_dlq;
 DROP table edu_etl.mv_bronze_to_silver;
+DROP table edu_dlq.ym_visits;
 
 SELECT event_date, count(*) FROM edu_silver.ym_visits GROUP BY event_date;
 
