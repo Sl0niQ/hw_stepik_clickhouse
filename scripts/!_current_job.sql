@@ -16,6 +16,7 @@ SELECT event_date, count(*) FROM edu_silver.ym_visits GROUP BY event_date;
 SELECT event_date, count(*) FROM edu_dlq.ym_visits GROUP BY event_date;
 
 SELECT event_date, count(*) FROM edu_bronze.ym_visits GROUP BY event_date;
+SELECT count(*) FROM edu_gold.users_daily_master WHERE date = '2013-11-18';
 
 INSERT INTO edu_dlq.ym_visits
 SELECT 	* 
